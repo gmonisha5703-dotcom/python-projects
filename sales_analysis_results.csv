@@ -1,0 +1,11 @@
+Product,Category,Quantity,Price,Total Sales
+Laptop,Electronics,5,50000,250000
+Mobile,Electronics,10,20000,200000
+Tablet,Electronics,8,15000,120000
+Laptop,Electronics,3,50000,150000
+Mobile,Electronics,12,20000,240000
+Headphones,Accessories,15,2000,30000
+Tablet,Electronics,6,15000,90000
+Laptop,Electronics,4,50000,200000
+Mobile,Electronics,9,20000,180000
+Headphones,Accessories,20,2000,40000
